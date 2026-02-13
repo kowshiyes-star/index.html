@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For My Husband</title>
+</head>
+<body style="text-align:center;margin-top:25%;font-family:sans-serif;background:#fff0f5">
+<h2>My Love ❤️</h2>
+<p>Let’s forget the past. Mistakes do happen.<br><br>
+Can we start our new life again,<br>
+for the sake of our little Saara? 🌸</p>
+
+<button onclick="r.innerHTML='❤️ Thank you for choosing us.'">Yes</button>
+<button onclick="r.innerHTML='Please think again… we are worth it ❤️'">No</button>
+
+<p id="r" style="margin-top:20px;font-weight:bold;"></p>
+</body>
+</html>
